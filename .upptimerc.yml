@@ -5,7 +5,7 @@ repo: dalil-lagnatak-status
 # address containing an identifier (spec FR-16).
 sites:
   - name: dalil-lagnatak (home page)
-    url: https://dalil-lagnatak.pages.dev/
+    url: https://dalil-lagnet-sherif-el-sebaey-2027.pages.dev/
 
 # Down incidents open an issue assigned to the owner, so GitHub emails the owner.
 assignees:
@@ -14,7 +14,7 @@ assignees:
 status-website:
   baseUrl: /dalil-lagnatak-status
   name: dalil-lagnatak status
-  introTitle: "Uptime of dalil-lagnatak.pages.dev"
+  introTitle: "Uptime of dalil-lagnet-sherif-el-sebaey-2027.pages.dev"
   introMessage: "Checks the public home page every 5 minutes. No student data is involved."
   navbar:
     - title: Status
