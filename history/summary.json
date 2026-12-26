@@ -1,8 +1,8 @@
 [
   {
     "name": "dalil-lagnatak (home page)",
-    "url": "https://dalil-lagnatak.pages.dev/",
-    "icon": "https://icons.duckduckgo.com/ip3/dalil-lagnatak.pages.dev.ico",
+    "url": "https://dalil-lagnet-sherif-el-sebaey-2027.pages.dev/",
+    "icon": "https://icons.duckduckgo.com/ip3/dalil-lagnet-sherif-el-sebaey-2027.pages.dev.ico",
     "slug": "dalil-lagnatak-home-page",
     "status": "up",
     "uptime": "100.00%",
@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 217,
-    "timeDay": 247,
-    "timeWeek": 217,
-    "timeMonth": 217,
-    "timeYear": 217,
+    "time": 220,
+    "timeDay": 236,
+    "timeWeek": 220,
+    "timeMonth": 220,
+    "timeYear": 220,
     "dailyMinutesDown": {}
   }
 ]
